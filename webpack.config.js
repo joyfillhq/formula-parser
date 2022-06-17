@@ -13,6 +13,7 @@ const config = {
     main: path.resolve(ROOT_DIRECTORY, 'src/index.js'),
   },
   output: {
+    globalObject: 'this',
     library: 'formulaParser',
     libraryTarget: 'umd',
     path: path.resolve(ROOT_DIRECTORY, 'dist'),
