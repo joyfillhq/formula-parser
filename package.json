@@ -1,11 +1,8 @@
 {
   "name": "@builttocreate/hot-formula-parser",
-  "version": "5.0.0-rc2",
+  "version": "5.0.0-rc3",
   "description": "Formula parser",
   "main": "dist/formula-parser.min.js",
-  "exports": {
-    "./package.json": "./package.json"
-  },
   "scripts": {
     "clean": "rimraf tmp coverage",
     "lint": "eslint src test",
