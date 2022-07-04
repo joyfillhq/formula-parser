@@ -1,6 +1,6 @@
 {
   "name": "@builttocreate/hot-formula-parser",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "Formula parser",
   "main": "dist/formula-parser.min.js",
   "scripts": {
